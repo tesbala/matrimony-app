@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "150307614488",
+    "firebase_url": "https://mataimony-default-rtdb.firebaseio.com",
+    "project_id": "mataimony",
+    "storage_bucket": "mataimony.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:150307614488:android:aaab6fd8e70827dbd8f86d",
+        "android_client_info": {
+          "package_name": "com.kattu.nayakkan.matrimony.kattunayakkan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgOcD6Edu_2f6NYuMS0GtmqLl11wq7HTg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
